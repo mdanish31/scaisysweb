@@ -90,7 +90,7 @@ export default function AuthPage({ onClose, onSuccess }: AuthPageProps) {
         {/* Header */}
         <div className="flex items-center justify-between p-6 border-b border-white/8">
           <div className="flex items-center gap-3">
-            <img src="/WhatsApp_Image_2026-05-22_at_6.49.22_PM-removebg-preview.png" alt="SCAISYS" className="h-9 w-auto object-contain" style={{ maxWidth: '130px' }} />
+            <img src="/logofav.png" alt="SCAISYS" className="h-9 w-auto object-contain" style={{ maxWidth: '130px' }} />
             <span className="text-white font-semibold">{mode === 'login' ? 'Sign In' : 'Create Account'}</span>
           </div>
           <button onClick={onClose} className="w-8 h-8 flex items-center justify-center rounded-lg bg-white/5 hover:bg-white/10 text-white/60 hover:text-white transition-all">

@@ -107,7 +107,7 @@ export default function App() {
     return (
       <div className="min-h-screen bg-[#020810] flex items-center justify-center">
         <div className="flex flex-col items-center gap-4">
-          <img src="/WhatsApp_Image_2026-05-22_at_6.49.22_PM-removebg-preview.png" alt="SCAISYS" className="h-14 w-auto object-contain animate-pulse" />
+          <img src={`${import.meta.env.BASE_URL}logofav.png`} alt="SCAISYS" className="h-14 w-auto object-contain animate-pulse" />
           <div className="w-8 h-8 border-2 border-[#0ea5e9] border-t-transparent rounded-full animate-spin" />
         </div>
       </div>

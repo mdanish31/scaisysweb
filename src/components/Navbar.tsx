@@ -41,7 +41,7 @@ export default function Navbar({ onNavigate, currentUser, onLogout }: NavbarProp
           {/* Logo */}
           <button onClick={() => handleNav('hero')} className="flex items-center gap-3 group">
             <img
-              src="/WhatsApp_Image_2026-05-22_at_6.49.22_PM-removebg-preview.png"
+              src={`${import.meta.env.BASE_URL}logofav.png`}
               alt="SCAISYS"
               className="h-16 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
               style={{ maxWidth: '220px' }}
